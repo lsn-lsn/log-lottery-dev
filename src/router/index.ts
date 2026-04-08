@@ -80,25 +80,25 @@ export const configRoutes = {
                         title: i18n.global.t('sidebar.viewSetting'),
                         icon: 'face',
                     },
-                }
-                // {
-                //     path: '/log-lottery/config/global/image',
-                //     name: 'ImageConfig',
-                //     component: () => import('@/views/Config/Global/ImageConfig/index.vue'),
-                //     meta: {
-                //         title: i18n.global.t('sidebar.imagesManagement'),
-                //         icon: 'image',
-                //     },
-                // },
-                // {
-                //     path: '/log-lottery/config/global/music',
-                //     name: 'MusicConfig',
-                //     component: () => import('@/views/Config/Global/MusicConfig/index.vue'),
-                //     meta: {
-                //         title: i18n.global.t('sidebar.musicManagement'),
-                //         icon: 'music',
-                //     },
-                // },
+                },
+                {
+                    path: '/log-lottery/config/global/image',
+                    name: 'ImageConfig',
+                    component: () => import('@/views/Config/Global/ImageConfig/index.vue'),
+                    meta: {
+                        title: i18n.global.t('sidebar.imagesManagement'),
+                        icon: 'image',
+                    },
+                },
+                {
+                    path: '/log-lottery/config/global/music',
+                    name: 'MusicConfig',
+                    component: () => import('@/views/Config/Global/MusicConfig/index.vue'),
+                    meta: {
+                        title: i18n.global.t('sidebar.musicManagement'),
+                        icon: 'music',
+                    },
+                },
             ],
         },
         {
